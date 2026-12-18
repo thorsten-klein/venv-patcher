@@ -35,6 +35,7 @@ You replace a function at runtime:
 
 ```python
 import requests.utils
+
 requests.utils.some_function = my_fixed_function
 ```
 
